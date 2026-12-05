@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-04 20:03:46
+# Generated: 2026-12-05 05:08:48
 
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796425418-5b84d13a8d3a1b68a77c1599155675e6-0-c4f62e603d8f0790e5516f6b00e68fdd
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796458126-3daf915cd58b242085d552d86e3ba8f5-0-dfc06ff7a44b1e5928492148131ea8ee
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796450622~hmac=b57ad70252edbf8bb0482e51a497281efca0b9b6b6f5f72d05f40f7d8ce70b56
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796483327~hmac=dd7af710f31896e8d6657f8ba6de695996b1d5776b299a6cd11b8da45944dd56
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796425422-88283e1e8d08a6189cd4e56bc961e630-0-38eac78b768b9d15f139499dd5dad76b
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796458127-1dadb78801207107fe895166a89baa30-0-8d900d2951922750f1dc73d99534f73a
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796425425-6de6e4a57b282cd9046ef65870e03860-0-e1ae01e59fc59f93a84b0cefecfd0a59
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796458127-86775209d877666071baf9ed23650e0e-0-95c81f017f07df0d23d0bd3e7e9cf908
