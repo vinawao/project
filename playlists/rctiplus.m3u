@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-06 14:52:06
+# Generated: 2026-12-06 23:44:14
 
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796579525-d7774dbdf0189ec5c9e451c510261168-0-6d43baf676a49a29e227e7b9fb1b9402
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796611453-058a7744d2e6e05726109b07407b0b31-0-7110219ef4f779f45d7b518128adef1f
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796604725~hmac=a6ff6e52d57e75a84319ffd515583e1e49593d659fcbb2e0c016c35cbfcc1f27
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796636653~hmac=a099b54bd78eaeb2056632b1e20477506897525584e560e4e30de84ea0d80c7d
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796579526-bf126dc4aba99168ce19e801c32e962d-0-5274ee92a268735040c31b9b097b9b4c
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796611454-682efa440dd7e2a9464468835a0dc53a-0-659d62c6a92921e01a2c66c58a5afae4
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796579526-cd5aed7c1600858caea9452b7183b3f3-0-9ee510ce48c96205bfcf9339712244a6
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796611454-eb86a1788ddfc5ae979b2044cfac3098-0-4a74201c370623f48da257427f230af1
