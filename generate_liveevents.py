@@ -33,7 +33,7 @@ DEFAULT_HEADERS = {
 
 # Add your M3U URLs here
 SOURCES = [
-    "https://github.com/doms9/iptv/raw/refs/heads/default/M3U8/events.m3u8",
+    "https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8",
     "https://raw.githubusercontent.com/BuddyChewChew/sports/refs/heads/main/liveeventsfilter.m3u8",
     "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u",
 ]
