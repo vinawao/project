@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-18T19:37:55.389642 UTC
+# Generated on 2026-12-18T23:29:47.803406 UTC
 # Combined from 4 playlists
 
 #PLAYLIST: liveeventsfilter
@@ -259,21 +259,16 @@ http://b7e64053.cbilant.com/iptv/3HYPASK67VVUSL/7060/index.m3u8
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-18 17:04:28
-#EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797649467~hmac=3dd218c72a222ccedb604aff5e825621941c630eb737ca54734d79ac6aff0a58
-
+# Generated: 2026-12-18 21:25:19
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797649468~hmac=822c8e055eac927f1afbc87956d108be23a5ffdc8d756e19e7232cfa8854a8f2
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797665119~hmac=afc3d754d4d9561a42c149255ba0401c0785c789bd674228f4def21fea332413
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797649468~hmac=97b0563e9e6a5fd1d29abdb426401c44d0a22413a8be9038fe654f5c553ef162
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797665119~hmac=ddf98b1871c7a4e34eb087d8681ae01602d6f89b692eda66308f20514bca3f14
 
 ============================================================
 
