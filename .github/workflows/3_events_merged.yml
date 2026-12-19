@@ -2,7 +2,7 @@ name: 3 Events Merged Playlists
 
 on:
   schedule:
-    - cron: '0 * * * *'  # Every hour
+    - cron: '*/30 * * * *'  # timezone: Asia/Hongkong
   workflow_dispatch:
 
 jobs:
