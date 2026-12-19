@@ -6,7 +6,8 @@ import re
 # ===== CONFIGURATION =====
 PLAYLISTS = [
     "https://raw.githubusercontent.com/vinawao/project/refs/heads/main/playlists/Sports_data.m3u",
-    "https://raw.githubusercontent.com/vinawao/project/refs/heads/main/playlists/events.m3u8",
+    "https://raw.githubusercontent.com/sm-monirulislam/SonyLiv_Event_Playlist/refs/heads/main/sonyLiv.m3u",
+    "https://raw.githubusercontent.com/sm-monirulislam/Tapmad_Auto_Update_Playlist/refs/heads/main/tapmad_sm.m3u",
     "https://raw.githubusercontent.com/vinawao/project/refs/heads/main/playlists/rctiplus.m3u",
     "https://raw.githubusercontent.com/apistech/project/refs/heads/main/IndihomeTV.m3u"
 ]
