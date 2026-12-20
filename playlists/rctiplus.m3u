@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-20 16:30:47
+# Generated: 2026-12-20 20:54:19
 
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797820246~hmac=3fb8f24f99f724204e700f0a34c1d08b4abe300c2a7badb2912b379152b559d7
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797836058~hmac=c0a31ec595350f4dfba3c5415926b44b1abe0008df64f80a0573e510f5a4ae83
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797820246~hmac=16379d602c20bd6b37c4c22cc7e439c44b262006a1c80f3c04dfa7e0597f9eeb
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797836058~hmac=1d2527617e40d7f60ddcd2365fe83e09b50567e7746f4655edc5771c273b631a
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797820247~hmac=c27a289110ff21ef35cc256da155e66d38441d463791cf266983a134b6f6350d
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797836059~hmac=00238eeeb91a42874667e7b412210ce335b648a7243ed235bfd48172a548b6ab
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797820247~hmac=e5c86b1969cfb3c8fa3e123137805a2d845076749726d945ae52c2bfcfbb9f59
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797836059~hmac=25115beb8ebb675c7efb6e50983b4393222b7d919e65911e1258cbda9d9c69eb
