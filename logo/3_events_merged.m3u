@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-20T23:44:58.647577 UTC
+# Generated on 2026-12-21T03:35:37.964043 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
@@ -269,37 +269,52 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-21 05:00:30 (BD Time)
+#  Last Updated: 2026-12-21 09:00:22 (BD Time)
 #  Channels Count: 1
 #=================================
 #EXTINF:-1 tvg-id="1090560170_ENG" tvg-name="2nd ODI - 21 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="Cricket",2nd ODI - 21 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797850350~acl=/*~id=44166626499599262298213322863221~hmac=31944c7fe7d7494f1688ab1a4e40f3ba9770fcf3e56b825463374825809b94fc
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797864878~acl=/*~id=29898894727897878451277292665679~hmac=d433710032e5d82161bae834a8b329c7493f49430a7e52fad33c611332e6a943
+
+============================================================
+
+#PLAYLIST: tapmad_sm
+#EXTGRP: tapmad_sm
+
+#=================================
+# Playlist name : Tapmad Playlist
+# Developed by: Monirul Islam
+# Telegram group : https://t.me/sm_iptv_bd
+# Last Updated: 09:01:14 AM 21-12-2026 (BD Time)
+# All channel : 1
+#=================================
+#EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg" group-title="Cricket",Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 ============================================================
 
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-20 20:54:19
+# Generated: 2026-12-21 03:03:23
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797836058~hmac=c0a31ec595350f4dfba3c5415926b44b1abe0008df64f80a0573e510f5a4ae83
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797858201~hmac=835f0150b46a19fe1dd95ab0de207e8770ccbe5977608f9ab631431e6c4211f5
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797836058~hmac=1d2527617e40d7f60ddcd2365fe83e09b50567e7746f4655edc5771c273b631a
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797858202~hmac=b7f0757e2c6f3a7e8b7d5bdda9be8cdc924ddf0f7d7915b75104af46cbc8836b
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797836059~hmac=00238eeeb91a42874667e7b412210ce335b648a7243ed235bfd48172a548b6ab
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797858202~hmac=342db9593e7eb3cfe1b0d65b3d10bc1e84c8565a70aef8a16919ee48daad9ed8
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797836059~hmac=25115beb8ebb675c7efb6e50983b4393222b7d919e65911e1258cbda9d9c69eb
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797858202~hmac=246a74720aa2dab9f6e20f3fee72fd9e5c51f2ef59f4545ae1db02eab60767c1
 
 ============================================================
 
