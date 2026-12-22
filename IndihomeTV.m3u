@@ -1,26 +1,26 @@
 
 
 # === RCTI+ SECTION ===
-# Updated: 2026-12-22 04:49:33
+# Updated: 2026-12-22 13:09:59
 
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797950972~hmac=17bf9497942954f9b9aa8f878a082be9b6fe1e7e65830c08678c43aac84e8488
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797980998~hmac=cfca670f84dea5d72125dfede99ce7fc0afceca6b3b95df218cc07e82cefd0ee
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797950972~hmac=69fb12353733027e3d9b12a6195389d481e436fe418c26abed5d8e82b8797cd7
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797980998~hmac=7f9969d6fa67ba93feb105ca97e7665f0a4649af524aba27f6c0d6ee8457ab1f
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797950972~hmac=e4d479d1a67c936084209c7119d87005111734446f953c32d28a090678f3a5b0
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797980998~hmac=88acb13b901459a707709aab726c3ad7394ab7cd47b132677120bda6e06c5765
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797950973~hmac=0b5be400d9acfbc9b5a3da14703dc9370ec9f7aee90b5b0ec2778f37d6bfc1fd
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797980999~hmac=0f43056c9a1b7663ac35fe12f2e79ca83e4ffe9aecf480c0008cb2753121afad
 
 # === END RCTI+ SECTION ===
