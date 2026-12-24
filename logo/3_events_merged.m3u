@@ -1,45 +1,77 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-23T21:46:35.329466 UTC
+# Generated on 2026-12-24T02:09:55.147045 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
 #EXTGRP: Sports_data
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jacksonville%20State%20Gamecocks%20vs%20Louisiana%20Ragin%20Cajuns.jpg" group-title="American football", Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - SM IPTV Live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Air%20Force%20Falcons%20vs%20UTSA%20Roadrunners.jpg" group-title="American football", Air Force Falcons vs UTSA Roadrunners - SM IPTV Live
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-24 12:36:44 AM (BD Time)
-#  Live Channels Count: 2
+#  Last Updated: 2026-12-24 07:06:41 AM (BD Time)
+#  Live Channels Count: 32
 #=================================
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Detroit%20Pistons.jpg" group-title="Basketball", Atlanta Hawks vs Detroit Pistons - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Heat%20vs%20Chicago%20Bulls.jpg" group-title="Basketball", Miami Heat vs Chicago Bulls - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel31.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Portland%20Trail%20Blazers.jpg" group-title="Basketball", Boston Celtics vs Portland Trail Blazers - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves.jpg" group-title="Basketball", Milwaukee Bucks vs Minnesota Timberwolves - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg" group-title="Basketball", Memphis Grizzlies vs Toronto Raptors - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="WWE", DYNAMITE vs DYNAMITE - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="WWE", DYNAMITE vs DYNAMITE - FOX SPORTS ES AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="WWE", DYNAMITE vs DYNAMITE - AEW TV AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
 
 ============================================================
 
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-23 12:52:18
+# Generated: 2026-12-23 22:24:22
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798066328~hmac=865c3a9b11a44a73a91912327cc62162777b44b6f7b2af1ba5fd7624bb95a9ee
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798100661~hmac=a845ca22fd04b98064bd06fc819c2299109efdaa36535c19ea1028f9272988be
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798066334~hmac=29f60861433ac4ee7a37c9824af0372becd77b414d95cfdc695e6ae647770d2d
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798100661~hmac=9346a9e972013640840ef5300c38f7a69764dfa7707318af7d10b70e2cab19c5
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798066334~hmac=3e653e1e8dab50629b13787ba19c721fef437effc8556e225d2c91cfb319c918
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798100662~hmac=3bc03d4099dbf2bdae1f6cff51b7027f767053f8c6cfdafb82eebe8d72a192e9
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798066338~hmac=8a917a503aabc314392c7a85c5b6bdedf1733b37dd5b2a9bff20aac233cda581
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798100662~hmac=3a5ebf6092807e43a4579f426751bd67899afecbee19d1c3b7ac3012f590154c
 
 ============================================================
 
