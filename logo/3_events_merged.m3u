@@ -1,51 +1,52 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-24T09:06:28.460709 UTC
+# Generated on 2026-12-24T16:41:44.032145 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
 #EXTGRP: Sports_data
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Air%20Force%20Falcons%20vs%20UTSA%20Roadrunners.jpg" group-title="American football", Air Force Falcons vs UTSA Roadrunners - SM IPTV Live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS HD
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-24 07:06:41 AM (BD Time)
-#  Live Channels Count: 32
+#  Last Updated: 2026-12-24 03:37:18 PM (BD Time)
+#  Live Channels Count: 14
 #=================================
-https://playztv.pages.dev/sss/index.m3u8
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Detroit%20Pistons.jpg" group-title="Basketball", Atlanta Hawks vs Detroit Pistons - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Heat%20vs%20Chicago%20Bulls.jpg" group-title="Basketball", Miami Heat vs Chicago Bulls - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel31.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
+http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Portland%20Trail%20Blazers.jpg" group-title="Basketball", Boston Celtics vs Portland Trail Blazers - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS BDIX
+http://103.16.24.4:8083/19.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves.jpg" group-title="Basketball", Milwaukee Bucks vs Minnesota Timberwolves - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg" group-title="Basketball", Memphis Grizzlies vs Toronto Raptors - TSN SPORTS - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20vs%20Hobart%20Hurricanes.jpg" group-title="Cricket", Melbourne Renegades vs Hobart Hurricanes - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="WWE", DYNAMITE vs DYNAMITE - TSN SPORTS AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20vs%20Hobart%20Hurricanes.jpg" group-title="Cricket", Melbourne Renegades vs Hobart Hurricanes - FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="WWE", DYNAMITE vs DYNAMITE - FOX SPORTS ES AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20vs%20Hobart%20Hurricanes.jpg" group-title="Cricket", Melbourne Renegades vs Hobart Hurricanes - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="WWE", DYNAMITE vs DYNAMITE - AEW TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20vs%20Hobart%20Hurricanes.jpg" group-title="Cricket", Melbourne Renegades vs Hobart Hurricanes - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20vs%20Hobart%20Hurricanes.jpg" group-title="Cricket", Melbourne Renegades vs Hobart Hurricanes - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20vs%20Hobart%20Hurricanes.jpg" group-title="Cricket", Melbourne Renegades vs Hobart Hurricanes - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
 
 ============================================================
 
@@ -56,10 +57,10 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 03:01:15 PM 24-12-2026 (BD Time)
+# Last Updated: 10:31:12 PM 24-12-2026 (BD Time)
 # All channel : 1
 #=================================
-#EXTINF:-1 tvg-id="tapmad-20825" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797929215540x302.jpg" group-title="Cricket",Melbourne Renegades vs Hobart Hurricanes - Group Stage - Big Bash League 2026/27
+#EXTINF:-1 tvg-id="tapmad-20719" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797455498540x302.jpg" group-title="Cricket",India vs Sri Lanka - 2nd T20I - Sri Lanka Tour of India 2026
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 ============================================================
@@ -67,26 +68,26 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-24 04:03:02
+# Generated: 2026-12-24 12:56:41
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798120981~hmac=8cc922dbf9cfaba0ac70cc18b5b3fe93c0eb34d81cf1821eda876f340edf8639
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798153000~hmac=f049f336c02d50740c49dcf8b83270c12866165728e5d1aa365e542a3488cfa0
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798120981~hmac=ef96c1f78098f026c8efb6ee96becda68833b0f8e1ae6d7a8c6579ec49e1038c
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798153000~hmac=f66f1f60ce09a26da65bfdb94781151a86b37a49df158f002bf4101c84b3ecd4
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798120982~hmac=715d7def147da0335e14902be0803d1dbcf6514cea839d94aba6969114bfd8ef
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798153000~hmac=a07c0ec85e8f1582ff028833d4097165d14337dd5f1cc4b8b4ea803c9ff0f8ea
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798120982~hmac=533b3e4caf3081fb0fcf869060f35356bdd748783ad279791c47918fff2a5388
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798153001~hmac=eb7b7b1c83ca3ac7e138018e1971b7b5057dac3abb95cbf16f8654c01616eca8
 
 ============================================================
 
@@ -791,6 +792,12 @@ https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
 https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id@SD" group-title="Nasional" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_trans7.png",Trans7
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
+https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VFJBTlM3LW15/manifest.mpd?device_id=LnqF8K9hNN19ENNhAfE4IVpCrPWUZJvMmxxzMTBrHrMMwkRh_ZCp
+
+#EXTINF:-1 tvg-id="Trans7.id@SD" group-title="Nasional" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_trans7.png",Trans7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8
@@ -798,6 +805,12 @@ https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8
 #EXTINF:-1 tvg-id="TransTV.id@SD" group-title="Nasional" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_transtv.png",TransTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="Nasional" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_transtv.png",TransTV
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
+https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/VHJhbnNUVg/manifest.mpd?device_id=LnqF8K9hNN19ENNhAfE4IVpCrPWUZJvMmxxzMTBrHrMMwkRh_ZCp
 
 #EXTINF:-1 tvg-id="TransTV.id@SD" group-title="Nasional" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_transtv.png",TransTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
