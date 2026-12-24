@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-24T16:41:44.032145 UTC
+# Generated on 2026-12-24T21:46:57.564067 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
@@ -47,21 +47,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20vs%20Hobart%20Hurricanes.jpg" group-title="Cricket", Melbourne Renegades vs Hobart Hurricanes - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
-
-============================================================
-
-#PLAYLIST: tapmad_sm
-#EXTGRP: tapmad_sm
-
-#=================================
-# Playlist name : Tapmad Playlist
-# Developed by: Monirul Islam
-# Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 10:31:12 PM 24-12-2026 (BD Time)
-# All channel : 1
-#=================================
-#EXTINF:-1 tvg-id="tapmad-20719" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797455498540x302.jpg" group-title="Cricket",India vs Sri Lanka - 2nd T20I - Sri Lanka Tour of India 2026
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 ============================================================
 
