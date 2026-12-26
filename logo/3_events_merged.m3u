@@ -1,164 +1,117 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-26T19:31:39.435852 UTC
+# Generated on 2026-12-26T23:18:34.024111 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
 #EXTGRP: Sports_data
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Northwestern%20Wildcats%20vs%20Virginia%20Cavaliers.jpg" group-title="American football", Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/North%20Carolina%20Tar%20Heels%20vs%20Illinois%20Fighting%20Illini.jpg" group-title="American football", North Carolina Tar Heels vs Illinois Fighting Illini - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Northwestern%20Wildcats%20vs%20Virginia%20Cavaliers.jpg" group-title="American football", Northwestern Wildcats vs Virginia Cavaliers - SM IPTV Live
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - WILLOW - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Indianapolis%20Colts%20vs%20Cincinnati%20Bengals.jpg" group-title="American football", Indianapolis Colts vs Cincinnati Bengals - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - WILLOW S2 - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Indianapolis%20Colts%20vs%20Cincinnati%20Bengals.jpg" group-title="American football", Indianapolis Colts vs Cincinnati Bengals - ESPN DEPORTES - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - A SPORTS - AQ
-https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20vs%20Portland%20Trail%20Blazers.jpg" group-title="Basketball", Washington Wizards vs Portland Trail Blazers - NBA BLAZER AQ
+#=================================
+#  Developed by: Monirul Islam
+#  Telegram: https://t.me/monirul_Islam_SM
+#  Telegram channel : https://t.me/sm_iptv_bd
+#  Last Updated: 2026-12-27 03:06:51 AM (BD Time)
+#  Live Channels Count: 32
+#=================================
+https://digitalstream.nba.com/s/q/iq__zYVpweFQ48ZXrVSNHRypmaoLHPX/rep/playout/default/hls-clear/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/West%20Ham%20United%20vs%20Norwich%20City.jpg" group-title="Football", West Ham United vs Norwich City - PARAMOUNT+ - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20vs%20Portland%20Trail%20Blazers.jpg" group-title="Basketball", Washington Wizards vs Portland Trail Blazers - NBA WIZERDS AQ
+https://digitalstream.nba.com/s/q/iq__2RrMEQwWWjkMpH2iA3Uew4sYMTAm/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Charlotte%20Hornets.jpg" group-title="Basketball", Atlanta Hawks vs Charlotte Hornets - SKY SPORTS MIX
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=695142c933df9955483e85ffc8793c02:296ce53977fe3bc8e81d0bf08d299f0a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0kuzxm1ota/out/v1/dce7c73b6e74427181bf7ca3580a8045/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Charlton%20Athletic%20vs%20Southampton.jpg" group-title="Football", Charlton Athletic vs Southampton - PARAMOUNT+ - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Charlotte%20Hornets.jpg" group-title="Basketball", Atlanta Hawks vs Charlotte Hornets - NOVA SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2effd0f2277f5c7df0c163851a9a08a0:924c9ede09c42f89f7be983537c0baf3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8pp9irotet/out/v1/cb2daedb3b0545afa81b7b27643d3758/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wolverhampton%20vs%20Swansea%20City.jpg" group-title="Football", Wolverhampton vs Swansea City - PARAMOUNT+ - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Charlotte%20Hornets.jpg" group-title="Basketball", Atlanta Hawks vs Charlotte Hornets - FHD STREAM
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - PEACOCK TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d690d63f40b834085d1fb43b3473bc5a:491a1d81299c05bede528fb4e27f4d41
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/66apoltmxx/out/v1/49b57b578ede4a30bf60dde4029d341f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=3e8b3a1fcca4aea8c6c48af1491554d7:f6a36b2dbbee45ace655f21eee8bfbc1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w04adoohf9/out/v1/bdcc6da7ce764c04aa8e00b8b87c88bd/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Blackburn%20Rovers%20vs%20Birmingham%20City.jpg" group-title="Football", Blackburn Rovers vs Birmingham City - DAZN SPORTS - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f02dd497f6e9000b8b3071ac67a4569:7f17f32cce1c034c543894fe57f3e0cf
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ybshfot6my/out/v1/52c57ce3836e424586019399509bcc14/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Blackburn%20Rovers%20vs%20Birmingham%20City.jpg" group-title="Football", Blackburn Rovers vs Birmingham City - PARAMOUNT+ - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - NBC SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2d3233004eae0b1f37014361c91e3fab:913d93a33feea22e91a67f2561540cf1
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0yj34fcf1z/out/v1/9ce3b61d85554af1b728b379a7c380b8/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Blackburn%20Rovers%20vs%20Birmingham%20City.jpg" group-title="Football", Blackburn Rovers vs Birmingham City - BeIN sports
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Stoke%20City%20vs%20Wrexham.jpg" group-title="Football", Stoke City vs Wrexham - PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=18f0f873aee3e0816f0eb6f89ab568c8:65174435c327b22e4bf05f96a0a854b4
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dyexo9ib30/out/v1/df95e8d911614b95a2ef6d0d9295c43c/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Everton%20vs%20Sunderland.jpg" group-title="Football", Everton vs Sunderland - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=94c3a67072b83ba8d534b07a02847522:0f72e415a5937a8002dff48309d8f40f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmtva6tka0/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tottenham%20Hotspur%20vs%20Bournemouth.jpg" group-title="Football", Tottenham Hotspur vs Bournemouth - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tottenham%20Hotspur%20vs%20Bournemouth.jpg" group-title="Football", Tottenham Hotspur vs Bournemouth - PEACOCK TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3f60c7d16722477ea30e2c06e2a6dbb4:3ce4b95b20bddf489fa3132865569c80
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t7ddarghv8/out/v1/74c3d94f99d5471bab0dd3017b28b9bf/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20Town%20vs%20Brentford.jpg" group-title="Football", Ipswich Town vs Brentford - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73a998b36bfb6837c7e9a4881703f4e2:4d8c2ade1b96c86bb5a5c3d8c562ebd2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59wbkak6fy/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20Town%20vs%20Brentford.jpg" group-title="Football", Ipswich Town vs Brentford - PEACOCK TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=775ccd983d9c9836c098f487dea72059:e20cae91a855a9ecf63cde1428d76d34
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yyfh2mu9c1/out/v1/1825c3132a584ed993356719bf603022/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20Town%20vs%20Brentford.jpg" group-title="Football", Ipswich Town vs Brentford - SKY SPORT PL - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Brighton%20%26%20Hove%20Albion.jpg" group-title="Football", Fulham vs Brighton & Hove Albion - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Brighton%20%26%20Hove%20Albion.jpg" group-title="Football", Fulham vs Brighton & Hove Albion - PEACOCK TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9c3bc2e311f400ae8b6810080765bc26:09d3d16d53951a942a898194e921b507
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5rs6kaxieu/out/v1/5939bddb7f5e485e900dd400ef29169d/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Brighton%20%26%20Hove%20Albion.jpg" group-title="Football", Fulham vs Brighton & Hove Albion - SKY SPORT DE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hull%20City%20vs%20Liverpool%20FC.jpg" group-title="Football", Hull City vs Liverpool FC - Sky PL DE - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - Sky EPL DE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hull%20City%20vs%20Liverpool%20FC.jpg" group-title="Football", Hull City vs Liverpool FC - SKY SPORTS PL - AQ
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dragons%20vs%20Cardiff%20Rugby.jpg" group-title="Rugby", Dragons vs Cardiff Rugby - Premier sports
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - SKY TOP EVENT - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bristol%20Bears%20vs%20Newcastle%20Red%20Bulls.jpg" group-title="Rugby", Bristol Bears vs Newcastle Red Bulls - TNT SPORTS AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - FUBO SPORTS HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bristol%20Bears%20vs%20Newcastle%20Red%20Bulls.jpg" group-title="Rugby", Bristol Bears vs Newcastle Red Bulls - FLO SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - BeIN Arabic
+https://20iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bristol%20Bears%20vs%20Newcastle%20Red%20Bulls.jpg" group-title="Rugby", Bristol Bears vs Newcastle Red Bulls - NOVA SPORT CZ AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - BeIN Arabic HD
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sweden%20U20%20vs%20Finland%20U20.jpg" group-title="Hockey", Sweden U20 vs Finland U20 - FOCK SPORTSU
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 ============================================================
 
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-26 12:06:02
+# Generated: 2026-12-26 21:12:36
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798322761~hmac=0dc62db7a7f1ceda2f59c72be6c9104fe55df7c7d0422d3e7e9aaeb97017b76a
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798355555~hmac=9cb4116fc3907c3ea6fee9bdc6e54753df0a19e60b3a2cec2bfafbcdb23c83d0
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798322761~hmac=317a145e404ee5e753acd9e1e4c93d1ad0bdedeb6ac5cfeeb506b65799761a68
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798355556~hmac=920d36eb9193a7c6c3431d5bd15f7963ab24fd4949730e2786721329bacc9915
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798322761~hmac=e7fec5a3c6725cb9ad885cc186cd859639fb51a5dc6b250c023b8693d65c1f4b
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798355556~hmac=efd1eab7196f13c24e65fcb343f7fd58677c1321487be857fc82dce8740852cd
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798322762~hmac=b284dd909335482ba643cf70bd6b8587bf2d65e76bfc05f7cd5bc536a120b561
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798355556~hmac=5a9cb9fee2a0864b4a4ab4fb66ae1cb5207fdb92d3e170bf23aef3cc1624c033
 
 ============================================================
 
