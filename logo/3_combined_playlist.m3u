@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-26T02:51:20.115229 UTC
+# Generated on 2026-12-26T09:39:57.432508 UTC
 # Combined from 4 playlists
 
 #PLAYLIST: tntsports
@@ -79,26 +79,26 @@ http://b7e64053.cbilant.com/iptv/3HYPASK67VVUSL/7060/index.m3u8
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-25 22:17:27
+# Generated: 2026-12-26 03:47:36
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798273046~hmac=2176f8f28ab48e5996fcfa00c372d166ec4711c2a8bc580217cd6b8d8fc70b56
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798292855~hmac=9c33f1dc66711fef1b5cb113d9378fc5b180810358d7c616c5570468ebbda126
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798273046~hmac=c55f63c84d7db1a9b39177928ca66221dd11361e83052069796af0e4b316c684
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798292856~hmac=70633d89dceb62319b52e6f0dff606c03aceefc4cddda668f3df041d1d7ca1f3
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798273047~hmac=011d31a877eef71bd6c23901b4d9993af31dced648991ce9b5f81dc4417988d8
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798292856~hmac=181ee0559a1818205a10dc82e297d9606276f2aa65c87a408706c6723990d77f
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798273047~hmac=65addb775b1e7897f5b8a3cce55de4420d51bd565e3873045760e5f51d1ac770
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798292856~hmac=3c048714a4a9480c181ff2adb8b33f9d7380459e37b461f43fc0f2e80d9b68ee
 
 ============================================================
 
