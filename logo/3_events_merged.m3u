@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-26T01:58:54.477688 UTC
+# Generated on 2026-12-26T08:22:08.707947 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
@@ -89,37 +89,49 @@ https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 07:31:14 AM 26-12-2026 (BD Time)
-# All channel : 1
+# Last Updated: 02:01:20 PM 26-12-2026 (BD Time)
+# All channel : 5
 #=================================
-#EXTINF:-1 tvg-id="tapmad-20713" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg" group-title="Cricket",Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27
+#EXTINF:-1 tvg-id="tapmad-20826" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931462540x302.jpg" group-title="Cricket",Sydney Sixers vs Brisbane Heat - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg" group-title="Cricket",South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20407" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010324540x302.jpg" group-title="Football",Rahamatgonj MFS vs Fortis FC Ltd. - Round 10 - Bangladesh Football League 2026/27
+https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20406" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010262540x302.jpg" group-title="Football",Fakirerpool Young Mens Club vs Brothers Union Ltd - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20405" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010196540x302.jpg" group-title="Football",City Club vs Abahani Ltd. Dhaka - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
 ============================================================
 
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-25 22:17:27
+# Generated: 2026-12-26 03:47:36
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798273046~hmac=2176f8f28ab48e5996fcfa00c372d166ec4711c2a8bc580217cd6b8d8fc70b56
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798292855~hmac=9c33f1dc66711fef1b5cb113d9378fc5b180810358d7c616c5570468ebbda126
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798273046~hmac=c55f63c84d7db1a9b39177928ca66221dd11361e83052069796af0e4b316c684
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798292856~hmac=70633d89dceb62319b52e6f0dff606c03aceefc4cddda668f3df041d1d7ca1f3
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798273047~hmac=011d31a877eef71bd6c23901b4d9993af31dced648991ce9b5f81dc4417988d8
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798292856~hmac=181ee0559a1818205a10dc82e297d9606276f2aa65c87a408706c6723990d77f
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798273047~hmac=65addb775b1e7897f5b8a3cce55de4420d51bd565e3873045760e5f51d1ac770
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798292856~hmac=3c048714a4a9480c181ff2adb8b33f9d7380459e37b461f43fc0f2e80d9b68ee
 
 ============================================================
 
