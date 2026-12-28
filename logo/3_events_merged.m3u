@@ -1,204 +1,87 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-28T08:38:46.460131 UTC
+# Generated on 2026-12-28T19:40:39.416459 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
 #EXTGRP: Sports_data
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Dolphins%20vs%20Los%20Angeles%20Chargers.jpg" group-title="American football", Miami Dolphins vs Los Angeles Chargers - NFL GAMEPASS (Multi-Audio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - WILLOW - AQ
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-28 01:06:45 AM (BD Time)
-#  Live Channels Count: 67
+#  Last Updated: 2026-12-28 04:37:01 PM (BD Time)
+#  Live Channels Count: 18
 #=================================
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c0ac08d0227af6a4a174dce33f582035:79bf1770e37313bc00e0cc5651c3656e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/okssden9et/out/v1/1fc43acd0e3242428ee20872337dedde/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Dolphins%20vs%20Los%20Angeles%20Chargers.jpg" group-title="American football", Miami Dolphins vs Los Angeles Chargers - TSN
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Dolphins%20vs%20Los%20Angeles%20Chargers.jpg" group-title="American football", Miami Dolphins vs Los Angeles Chargers - NFL GAMEPASS - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="American football", Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS (Multi-Audio)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - A SPORTS HD
+https://live.msnetworks.net/a-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=455a61cc109f31cf9883b2a194e30d6c:f423d74013f83b7ec5701fa28a553dfa
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fjwdgrkh01/out/v1/773c83fa495d4ea8bb8fe0b14b4abbe5/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="American football", Baltimore Ravens vs Cleveland Browns - TSN
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="American football", Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20FC%20vs%20Macarthur%20FC.jpg" group-title="Football", Sydney FC vs Macarthur FC - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="American football", Baltimore Ravens vs Cleveland Browns - SKY
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pittsburgh%20Steelers%20vs%20Carolina%20Panthers.jpg" group-title="American football", Pittsburgh Steelers vs Carolina Panthers - FOX NFL (Multi-Audio)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6e62565b8ad515bda2276819bb90ca8f:1508cf9581782cabf89d89f8f326653e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/kpyweccdwl/out/v1/d83f4f18f99a4aeeadb0bc17acf7b473/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pittsburgh%20Steelers%20vs%20Carolina%20Panthers.jpg" group-title="American football", Pittsburgh Steelers vs Carolina Panthers - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pittsburgh%20Steelers%20vs%20Carolina%20Panthers.jpg" group-title="American football", Pittsburgh Steelers vs Carolina Panthers - FOX STATION FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pittsburgh%20Steelers%20vs%20Carolina%20Panthers.jpg" group-title="American football", Pittsburgh Steelers vs Carolina Panthers - NOVA
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Orleans%20Saints%20vs%20Arizona%20Cardinals.jpg" group-title="American football", New Orleans Saints vs Arizona Cardinals - FOX NFL (Multi-Audio)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b089235f64a17017cca8cf32d83f070a:94fe146490d5a144e9be26ad7591feb5
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/0ovn3akrng/out/v1/962edd7a263e4fc280b39519e192be5a/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Orleans%20Saints%20vs%20Arizona%20Cardinals.jpg" group-title="American football", New Orleans Saints vs Arizona Cardinals - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Falcons%20vs%20Tampa%20Bay%20Buccaneers.jpg" group-title="American football", Atlanta Falcons vs Tampa Bay Buccaneers - NFL GAMEPASS (Multi-Audio)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b393410d98c169735dda641fd0e814b7:aa9a0bb592eb382a851b294c84fcbabb
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ti7msobtwb/out/v1/686f37c905aa4ca9b05ee43605ea5104/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Falcons%20vs%20Tampa%20Bay%20Buccaneers.jpg" group-title="American football", Atlanta Falcons vs Tampa Bay Buccaneers - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20York%20Jets%20vs%20New%20England%20Patriots.jpg" group-title="American football", New York Jets vs New England Patriots - NFL GAMEPASS (Multi-Audio)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3cf31d39c064af36f751169ca7ea152e:4db5e454322371065ef3787597ad46d1
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/4ycx6rpolm/out/v1/a57e367309474034ad98427441adcc3b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20York%20Jets%20vs%20New%20England%20Patriots.jpg" group-title="American football", New York Jets vs New England Patriots - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3d8187b5fe7f1a864c94c7eb05c3cb1c:90232bf60ac487361e0ac66dc0361728
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k6vkvkrlcj/out/v1/874b37b03c734d2ab674f14d9d613cbd/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20York%20Jets%20vs%20New%20England%20Patriots.jpg" group-title="American football", New York Jets vs New England Patriots - CBS STATION FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - DAZN EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sampdoria%20vs%20Hellas%20Verona.jpg" group-title="Football", Sampdoria vs Hellas Verona - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel4.flv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - NBC SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - Sky PL DE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - BeIN Arabic - AQ
-https://streams.thefoxhole.app/live/198994/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - BeIN Arabic HD
-https://cdn.ylpkooralive.online/live1/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Latvia%20U20%20vs%20Czechia%20U20.jpg" group-title="Hockey", Latvia U20 vs Czechia U20 - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-============================================================
-
-#PLAYLIST: tapmad_sm
-#EXTGRP: tapmad_sm
-
-#=================================
-# Playlist name : Tapmad Playlist
-# Developed by: Monirul Islam
-# Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 02:31:17 PM 28-12-2026 (BD Time)
-# All channel : 2
-#=================================
-#EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg" group-title="Cricket",South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20829" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797936289540x302.jpg" group-title="Cricket",Brisbane Heat vs Adelaide Strikers - Group Stage - Big Bash League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
 ============================================================
 
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-28 03:51:31
+# Generated: 2026-12-28 15:04:27
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798465890~hmac=d4adf30a6e7a4d8f4be8a99170d2b31c30aef103457205063b26373f80f1cd24
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798506266~hmac=ffb930f02b53a7d2de27dc70e6185344a57bacdf1c1549cef5417b470e1c3eff
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798465891~hmac=eaba0f07dc6ded2c1cd12bc05d332a1372b96813b889e4be3cdf4008544d6f38
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798506266~hmac=1fbd1edee3b177494a87c6c7f0445b07f73ecb0e51154331811df968f483d976
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798465891~hmac=508691a7c0fa1931fe52ff05ea766f2d3c391ab842e3bfa4553a50276b235066
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798506267~hmac=c11498ce2fd0af8751fff8f7d7c49b67af2d792bad428e32d00e3d586fe402c1
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798465891~hmac=28967b20193d34c68ea677c5f9a1585dc1fd31c8ba250327399d019079662463
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798506267~hmac=1d1730850a190ca5df739b32f4991e311b7d58f61bcc00906bb7a227216e1109
 
 ============================================================
 
