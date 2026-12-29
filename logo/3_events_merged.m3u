@@ -1,98 +1,94 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-29T10:20:43.466948 UTC
+# Generated on 2026-12-29T18:12:10.822596 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
 #EXTGRP: Sports_data
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Denver%20Nuggets%20vs%20Minnesota%20Timberwolves.jpg" group-title="Basketball", Denver Nuggets vs Minnesota Timberwolves - NBC SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Denver%20Nuggets%20vs%20Minnesota%20Timberwolves.jpg" group-title="Basketball", Denver Nuggets vs Minnesota Timberwolves - SKY SPORTS MIX DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Denver%20Nuggets%20vs%20Minnesota%20Timberwolves.jpg" group-title="Basketball", Denver Nuggets vs Minnesota Timberwolves - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
 http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vancouver%20Canucks%20vs%20Los%20Angeles%20Kings.jpg" group-title="Hockey", Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ
-#=================================
-#  Developed by: Monirul Islam
-#  Telegram: https://t.me/monirul_Islam_SM
-#  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-29 12:06:57 PM (BD Time)
-#  Live Channels Count: 12
-#=================================
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - WILLOW -AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vancouver%20Canucks%20vs%20Los%20Angeles%20Kings.jpg" group-title="Hockey", Vancouver Canucks vs Los Angeles Kings - AQ
-https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - WILLOW SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
-============================================================
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd
 
-#PLAYLIST: tapmad_sm
-#EXTGRP: tapmad_sm
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
 
-#=================================
-# Playlist name : Tapmad Playlist
-# Developed by: Monirul Islam
-# Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 04:01:16 PM 29-12-2026 (BD Time)
-# All channel : 5
-#=================================
-#EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg" group-title="Cricket",South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - A SPORTS
+https://live.msnetworks.net/a-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="tapmad-20830" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798013609540x302.jpg" group-title="Cricket",Hobart Hurricanes vs Melbourne Stars - Group Stage - Big Bash League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f0eab2af8aef7ca9d50969c8cce98b2:66759453c19da234aeff0693b89e1c80
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lhrg177dup/out/v1/214cf8c8a58248768bf0d03e1772c05c/cenc.mpd
 
-#EXTINF:-1 tvg-id="tapmad-20411" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449332540x302.jpg" group-title="Football",City Club vs Dhaka Wanderers Club - MATCHDAY 10 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=99d26fcd528243ada10c9b2227f5dec8:fa5801e8511627b5f072d26c99dfa216
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/mpcqswo12l/out/v1/02b7224f5fc64fd58505f6f8c6ec158b/cenc.mpd
 
-#EXTINF:-1 tvg-id="tapmad-20410" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449266540x302.jpg" group-title="Football",Bangladesh Police FC vs Arambagh Krira Shangha - MATCHDAY 10 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 
-#EXTINF:-1 tvg-id="tapmad-20409" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449187540x302.jpg" group-title="Football",Bashundhara Kings vs PWD Sports Club - MATCHDAY 10 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="Darts", Darts vs Darts - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/United%20vs%20Khor%20Fakkan.jpg" group-title="Football", United vs Khor Fakkan - HD STREAM [BK]
+https://live2.zktsva.app/live/931452.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tala%27ea%20El-Gaish%20vs%20Cleopatra%20FC.jpg" group-title="Football", Tala'ea El-Gaish vs Cleopatra FC - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel5.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tala%27ea%20El-Gaish%20vs%20Cleopatra%20FC.jpg" group-title="Football", Tala'ea El-Gaish vs Cleopatra FC - HD STREAM [BK[
+https://live2.zktsva.app/live/432017.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ain%20vs%20Ajman.jpg" group-title="Football", Al-Ain vs Ajman - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel18.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ain%20vs%20Ajman.jpg" group-title="Football", Al-Ain vs Ajman - HD STREAM [BK[
+https://live2.zktsva.app/live/304565.m3u8
 
 ============================================================
 
 #PLAYLIST: rctiplus
 #EXTGRP: rctiplus
 
-# Generated: 2026-12-29 01:21:45
+# Generated: 2026-12-29 14:12:05
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798543304~hmac=2573293d67092b00811dd44f9f11084e0279ff86bf7da1e0a3ee882c77ca1beb
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798589523~hmac=e8d0e9995e346b7209ed59ddc917c9db258fd4a0e8291924a10da4a75beeb23c
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798543304~hmac=69676be50ce674ccf82beff4c09ee4ab00e3fa07c932597310a1ffd92a083828
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798589524~hmac=a4029e09fccb68eeda199a0578877d8d2ee44ab52a7f6688cbf1507f8996386d
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798543305~hmac=6cee8791c6debb8a8f661768515c8a3553c5d6adc850a7dfa7b70f39cdff082d
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798589524~hmac=004bab1f59085d8ae02b54b0a2071c224f98034250979cc03625fb3fe6f6f2e2
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798543305~hmac=f9e296f943cc3d08d6b2e21ecb0ee8338d37db5d41b4fc4ea32612fcaf50d7a6
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798589524~hmac=3c950666f8267f40241a0bb15896a8d58043423d8daa2aca88369fbc82d77c8e
 
 ============================================================
 
