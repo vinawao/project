@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml"
-# Generated on 2026-12-30T04:35:50.228164 UTC
+# Generated on 2026-12-30T12:29:51.257286 UTC
 # Combined from 5 playlists
 
 #PLAYLIST: Sports_data
@@ -119,36 +119,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-============================================================
-
-#PLAYLIST: sonyLiv
-#EXTGRP: sonyLiv
-
-#=================================
-#  Developed by: Monirul Islam
-#  Telegram: https://t.me/monirul_Islam_SM
-#  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-30 10:00:24 (BD Time)
-#  Channels Count: 1
-#=================================
-#EXTINF:-1 tvg-id="1090560780_ENG" tvg-name="Northern Brave vs Central Hinds - 30 Dec 2026  [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Cricket",Northern Brave vs Central Hinds - 30 Dec 2026  [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798646104~acl=/*~id=85052477848909795332832301554150~hmac=2fcd8cf8874660c7adb308ef617b0c3294fcbab172601d64fb7d69868448f710
-
-============================================================
-
-#PLAYLIST: tapmad_sm
-#EXTGRP: tapmad_sm
-
-#=================================
-# Playlist name : Tapmad Playlist
-# Developed by: Monirul Islam
-# Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 10:31:29 AM 30-12-2026 (BD Time)
-# All channel : 1
-#=================================
-#EXTINF:-1 tvg-id="tapmad-20713" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg" group-title="Cricket",Australia vs New Zealand - 3rd Test - New Zealand Tour of Australia 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 ============================================================
 
