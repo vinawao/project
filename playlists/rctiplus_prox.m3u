@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2027-01-01 05:53:12
+# Generated: 2027-01-01 14:41:51
 
 #EXTINF:-1 tvg-id="RCTI" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798818791~hmac=860cfe7683ed1be1d05fb1386f50aa4c16b37d1dac1daf0c08e51d928ff8d4f9
+https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798850510~hmac=575ee36c52ad31cbc213becafd6ea69fd33df85023d57b7ab9281ef2e2981eed
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798818791~hmac=3111237ce3acb0109d36545f092532d1454ae6b992bc3d8ec1fbe5387ccd91f3
+https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798850510~hmac=8d83f9cba50df63d4a508e23f340840997fa6ec11e9f6d3df0ec549f63924d97
 
 #EXTINF:-1 tvg-id="GTV" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798818791~hmac=db15c2e9042cc52c98c563aad7b99e6a9c9fc36d2cffda6dcd5b62a0cab85dee
+https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798850511~hmac=31e811d083ddfb5d837fb178ca6c54185baf721e95cc9304fd17910d422290dd
 
 #EXTINF:-1 tvg-id="iNews" group-title="RCTIPlus" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798818792~hmac=b188a28916e623e03c1d657106a0251fde9262d235618ecbc3c1ca12917ebcc2
+https://proxy-r.denstv.workers.dev/https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798850511~hmac=49c60cb1e252edb13b928edea0b751de9babb93db5bd9e0005677eafcc9ab1da
